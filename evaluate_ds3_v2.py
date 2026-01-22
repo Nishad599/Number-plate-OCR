@@ -21,7 +21,7 @@ from datetime import datetime
 # CONFIGURATION
 # ============================================
 CONFIG = {
-    "model_path": "runs/detect/license_plate_v2_indian/weights/best.pt",
+    "model_path": "runs/detect/license_plate_v3_roboflow/weights/best.pt",
     "ds3_images": "Dataset/DS3/images",
     "ds3_excel": "Dataset/DS3/number_plate.xlsx",
     "confidence": 0.5,
